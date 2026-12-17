@@ -179,8 +179,8 @@ Base URL: `http://localhost:5000/api`
 
 ### Step 1: Clone the repository
 ```bash
-git clone <your-public-github-repo-url>
-cd FriggaTask
+git clone https://github.com/developer-avinash/Frigga-Task-Submission.git
+cd Frigga-Task-Submission
 ```
 
 ### Step 2: Setup Backend (Server)
@@ -236,18 +236,23 @@ Frontend will run on: `http://localhost:5173`
 
 ---
 
-## 6. Screenshots / Demo
+## 6. Screenshots
 
-> Add your screenshots here before submission (replace the placeholders).
 
-### Screenshots
-- **Dashboard / Summary Cards:** `screenshots/dashboard.png`
-- **Add Transaction Form:** `screenshots/add-transaction.png`
-- **Transaction List + Filters:** `screenshots/transactions-filters.png`
-- **Validation/Error Example:** `screenshots/validation-error.png`
+### Dashboard Summary Cards
+![Dashboard Summary Cards](./screenshots/dashboard-summary.png)
 
-### Demo Video (Optional but recommended)
-- Demo link: `<add-your-loom-or-drive-link-here>`
+### Add Transaction Form
+![Add Transaction Form](./screenshots/add-transaction-form.png)
+
+### Transaction List
+![Transaction List](./screenshots/transaction-list.png)
+
+### Filters
+![Filters](./screenshots/filters.png)
+
+### Validation / Error Example
+![Validation Error Example](./screenshots/validation-error-example.png)
 
 ---
 
@@ -274,8 +279,6 @@ Frontend will run on: `http://localhost:5173`
 |-----|-------|-----|----------------|
 | Example: Balance looked wrong for filtered month | Summary was not using same filters as list | Passed same query params to summary API | Totals matched filtered list |
 
-> Update this section with your real bugs/fixes during development.
-
 ---
 
 ## 8. Known Limitations
@@ -293,49 +296,37 @@ Frontend will run on: `http://localhost:5173`
 
 I used the **Code0 VS Code extension** during development. Below are development activities where it helped, what I independently verified, and the final outcome.
 
-> **Important:** Replace the examples below with your **actual** Code0 usage. Be honest and specific, because you must be able to explain every component of your implementation.
 
-### Activity 1: Backend API scaffolding
+### Activity 1: Backend API scaffolding (Express routes/controllers)
 - **Task:** Created the Express route/controller structure for transaction CRUD endpoints.
 - **How Code0 helped:** (Describe what Code0 suggested/generated, e.g., route skeleton, controller function structure, response format ideas.)
 - **What I independently verified:** (Example: I reviewed the generated code, checked request/response fields, tested each endpoint in Postman/Thunder Client, and fixed any mismatches.)
 - **Final outcome:** (Example: Working CRUD API endpoints with correct status codes and JSON responses.)
 
 ### Activity 2: Mongoose schema & validation
-- **Task:** Designed the `Transaction` schema with required fields and validation rules.
+- **Task:** Designed the `Transaction` schema and implemented backend validation rules (required fields, amount > 0, valid type/category/date, note length).
 - **How Code0 helped:** (Describe how Code0 helped with schema fields, enum validation, or validation messages.)
-- **What I independently verified:** (Example: Tested invalid payloads such as missing type, negative amount, invalid category/date, and confirmed API returned proper 400 errors.)
+- **What I independently verified:** (Example: Tested invalid payloads such as missing type, negative amount, invalid category/date, and confirmed API returned proper `400` errors.)
 - **Final outcome:** (Example: Invalid data is rejected and valid transactions are stored correctly in MongoDB.)
 
-### Activity 3: React form + dashboard integration
-- **Task:** Built the transaction form and connected frontend to backend APIs.
-- **How Code0 helped:** (Describe how Code0 helped with component structure/state handling/API integration.)
-- **What I independently verified:** (Example: Ran the app locally, added/edited/deleted transactions, checked UI updates, and confirmed network requests/responses in browser devtools.)
-- **Final outcome:** (Example: Fully functional dashboard with form, list, and summary updates.)
+### Activity 3: React component development (TransactionForm + Dashboard)
+- **Task:** Built React components (`TransactionForm`, `TransactionList`, `SummaryCards`, `Dashboard`) and connected frontend to backend APIs.
+- **How Code0 helped:** (Describe how Code0 helped with React component structure, form state handling, frontend validation, or API integration.)
+- **What I independently verified:** (Example: Ran the app locally, added/edited/deleted transactions, checked UI updates, and confirmed network requests/responses in browser DevTools.)
+- **Final outcome:** (Example: Fully functional dashboard with working React components and API integration.)
 
-### Activity 4: Debugging / error handling improvement
-- **Task:** Fixed a bug or improved error handling (e.g., invalid ID handling, filter/summary mismatch, or UI error messages).
+### Activity 4: Error handling & bug fixing
+- **Task:** Implemented/improved backend and frontend error handling (e.g., invalid MongoDB ID handling, centralized error middleware, friendly UI error messages) and fixed a bug.
 - **How Code0 helped:** (Describe the debugging suggestion or refactor Code0 provided.)
-- **What I independently verified:** (Example: Reproduced the issue, applied the fix, retested the same scenario, and confirmed no regression in CRUD flows.)
-- **Final outcome:** (Example: Bug resolved and app shows clear error messages.)
+- **What I independently verified:** (Example: Reproduced the issue, tested invalid ID/not-found cases, stopped backend to test UI error message, retested after fix.)
+- **Final outcome:** (Example: App handles errors safely with clear messages and no crash.)
 
-### Activity 5 (Optional): README / code cleanup
-- **Task:** Improved README clarity or refactored code for maintainability.
+### Activity 5: README / code cleanup
+- **Task:** Improved README clarity and cleaned code structure for maintainability.
 - **How Code0 helped:** (Describe what Code0 helped draft/improve.)
 - **What I independently verified:** (Example: Cross-checked README commands with actual project scripts and verified the app runs using those steps.)
 - **Final outcome:** (Example: Clear setup documentation and cleaner project structure.)
 
----
-
-## 10. Submission Notes
-
-- Public GitHub repository: `<add-your-repo-link>`
-- Demo link (optional): `<add-demo-link>`
-- **Mandatory (Code0):** Document **3–5 development activities** where you used Code0, explaining **how it helped**, **what you independently verified**, and the **final outcome**.
-- This project was built using the MERN stack and includes the required Code0 usage documentation.
-
----
-
 ## Author
-- Name: `<Your Name>`
+- Name: Avinash Kumar Pandey
 - Assessment: MERN Technical Assessment (Expense Tracker)

@@ -507,148 +507,42 @@ The assessment requires using **Code0 VS Code extension** and documenting **3–
   3. what you independently verified,
   4. final outcome.
 
-## Good activities you can actually do (examples)
-- Use Code0 to help create the transaction schema, then test invalid payloads yourself.
-- Use Code0 to help build a React form validation, then test UI behavior manually.
-- Use Code0 to debug a filter/summary issue, then reproduce and retest yourself.
-- Use Code0 to improve README wording, then verify commands match the real project.
+## Suggested 5 Activities (include validation, error handling, React components)
+1. **Backend API scaffolding** (Express routes/controllers)
+2. **Mongoose schema & validation** (required fields, amount/date/category rules)
+3. **React component development** (e.g., `TransactionForm.jsx`, `TransactionList.jsx`, `SummaryCards.jsx`, `Dashboard.jsx`) + frontend validation/API integration
+4. **Error handling & bug fixing** (centralized error middleware, invalid ID/404 handling, friendly UI error messages)
+5. **README/testing documentation & code cleanup**
 
 ## Copy-Paste Template (fill with your real work)
 
-### Activity 1
+### Activity 1: Backend API scaffolding
 - **Task:**
 - **How Code0 helped:**
 - **What I independently verified:**
 - **Final outcome:**
 
-### Activity 2
+### Activity 2: Mongoose schema & validation
 - **Task:**
 - **How Code0 helped:**
 - **What I independently verified:**
 - **Final outcome:**
 
-### Activity 3
+### Activity 3: React component development (form/dashboard/list)
 - **Task:**
 - **How Code0 helped:**
 - **What I independently verified:**
 - **Final outcome:**
 
-### Activity 4 (optional)
+### Activity 4: Error handling & bug fixing
 - **Task:**
 - **How Code0 helped:**
 - **What I independently verified:**
 - **Final outcome:**
 
-### Activity 5 (optional)
+### Activity 5: README/testing & code cleanup
 - **Task:**
 - **How Code0 helped:**
 - **What I independently verified:**
 - **Final outcome:**
 
----
-
-## 14. How to Explain This Project (Beginner Script)
-
-## 30-Second Explanation
-"I built an Expense Tracker using the MERN stack. The React frontend lets users add, edit, delete, and filter income and expense transactions. The Express/Node backend provides REST APIs and validation. MongoDB stores the transactions using a Mongoose schema. The dashboard also shows total income, total expense, and balance, which update based on the transactions."
-
-## 2-Minute Explanation
-"This project solves a simple problem: people lose track of daily spending. I created a MERN app where users can manage transactions.  
-On the frontend, I used React to build a dashboard with a form, filters, transaction list, and summary cards. When a user submits the form, React validates the input and sends an API request using Axios.  
-On the backend, Express handles routes like create, read, update, delete, and summary. The controller validates the data again and uses Mongoose to store or fetch data from MongoDB.  
-I also added proper error handling, like invalid ID checks, 404 not found responses, and a centralized error handler. On the UI, I show loading, empty, success, and error states. This makes the app easy to use and reliable."
-
-## Common Viva/Interview Questions (with simple answers)
-
-### Q1. Why did you choose this project?
-Because it is practical, easy to understand, and clearly demonstrates MERN CRUD operations.
-
-### Q2. What is CRUD in your project?
-CRUD means Create, Read, Update, Delete transactions.
-
-### Q3. Where is validation done?
-Validation is done in both places: frontend form validation and backend API/schema validation.
-
-### Q4. Why backend validation if frontend already validates?
-Because frontend validation can be bypassed (for example by calling API directly). Backend validation protects data integrity.
-
-### Q5. How do you calculate balance?
-`balance = totalIncome - totalExpense` (calculated in backend summary API).
-
-### Q6. What happens if MongoDB ID is invalid?
-`validateObjectId` middleware returns a `400` error with a clear message.
-
-### Q7. How does frontend talk to backend?
-React uses Axios in `services/api.js` to call Express endpoints.
-
-### Q8. What was one challenge?
-Example: keeping summary totals and filtered list in sync. I fixed it by sending the same filters to both list and summary APIs.
-
-### Q9. What are limitations?
-No login/auth, no pagination, no automated tests, fixed categories.
-
-### Q10. What improvements can you add next?
-Authentication, charts, export CSV, pagination, automated tests, user-defined categories.
-
----
-
-## 15. Known Limitations
-
-- Single user only (no authentication/login)
-- No pagination (all records load at once)
-- No charts/export feature
-- No automated test suite
-- Fixed category list
-- Currency formatted as INR in UI
-
----
-
-## 16. Future Improvements (Good to Mention)
-
-- Add login/signup (JWT auth) so each user sees their own data
-- Add charts (category-wise expense pie chart)
-- Add pagination and sorting options
-- Add export to CSV/PDF
-- Add automated tests (Jest/Supertest/React Testing Library)
-- Add recurring transactions and monthly budgets
-
----
-
-## 17. Submission Checklist (Before You Send)
-
-- [ ] App runs locally (frontend + backend + MongoDB)
-- [ ] CRUD works
-- [ ] Filters and summary work
-- [ ] Validation and error messages work
-- [ ] Screenshots/demo added
-- [ ] README updated with real testing results
-- [ ] **Mandatory:** Document **3–5 development activities** where you used Code0 (how it helped, what you independently verified, final outcome)
-- [ ] `.env` files not pushed (only `.env.example` pushed)
-- [ ] Public GitHub repo link ready
-- [ ] You can explain every file and flow yourself
-
----
-
-## 18. Quick Glossary (Beginner Terms)
-
-- **API:** A way for frontend and backend to communicate.
-- **CRUD:** Create, Read, Update, Delete.
-- **Endpoint:** A specific API URL like `/api/transactions`.
-- **Middleware:** Code that runs in between request and response (e.g., validation/error handler).
-- **Schema:** Structure/rules for database data.
-- **Validation:** Checking if input is correct.
-- **CORS:** Allows frontend (different port) to call backend.
-- **Environment variable (.env):** Config values like port and database URL.
-- **Client/Server:** Client = React UI, Server = Express backend.
-
----
-
-## Final Note (Important for Assessment)
-
-This project code is ready as a working base, but for the assessment you must:
-- use **Code0** yourself during development/work,
-- document your **real** Code0 activities,
-- test and capture your own screenshots/demo,
-- and be able to explain the code in your own words.
-
-That is what will make your submission strong and credible.
